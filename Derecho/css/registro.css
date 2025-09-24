@@ -1,0 +1,121 @@
+/* ===== REGISTRO EGRESADOS ===== */
+.registro-egresados {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #013B75;
+    overflow: scroll;
+}
+
+.re-header {
+    width: 100%;
+    background: #f7f7f7;
+    padding: 20px 20px;
+    border: 2px 0 solid #000;
+}
+
+.re-header-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.re-header-contenido img {
+    height: 80px;
+    width: auto;
+}
+
+.re-titulo-header {
+    text-align: center;
+}
+
+.re-titulo-header h1 {
+    font-size: 18px;
+}
+/* ======== Sidebar (menú lateral) ======== */
+.sidebar {
+    width: 250px;
+    background: #f0f0f0;      /* fondo gris claro */
+    padding: 20px 0;
+    box-shadow: inset -1px 0 0 #ddd; /* línea divisoria */
+    min-height: 100vh;        /* ocupa toda la altura */
+    position: sticky;         /* se queda fijo al hacer scroll */
+    top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    border-left: 4px solid transparent; /* para efecto al hacer hover */
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a:focus {
+    background: #003366;   /* azul institucional */
+    color: #fff;
+    border-left: 4px solid #ffcc00; /* franja amarilla al lado */
+}
+
+.re-contenido {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.re-formulario {
+    background: white;
+    border-radius: 15px;
+    padding: 50px;
+    max-width: 800px;
+    width: 100%;
+    margin-left: 270px;
+    margin-top: -50%;
+}
+
+.re-formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.re-inputs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.re-inputs input {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.re-formulario button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 25px;
+    background: #F4C430;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.re-formulario button:hover {
+    background: #ffdb4d;
+}

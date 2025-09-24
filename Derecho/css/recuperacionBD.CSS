@@ -1,0 +1,83 @@
+/* ===== Página de Recuperación ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #fff;
+}
+
+/* Fondo con imagen */
+.background-image {
+  background: url("/imagenes/campus.jpeg") no-repeat center center/cover;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Contenido centrado */
+.background-image .content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+/* Caja de login */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px 25px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: rgba(255,255,255,0.85);
+  color: #333;
+}
+
+.form-group input::placeholder {
+  color: #666;
+}
+
+/* Botón */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1E4A72;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #163a5f;
+}

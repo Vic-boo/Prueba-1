@@ -1,0 +1,85 @@
+/* ===== SOBRE CARRERA ===== */
+.sobrecarrera {
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.sobrecarrera-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f7f7;
+    padding: 20px 20px;
+}
+
+.sobrecarrera-header h2 {
+    text-align: center;
+    flex: 1;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sobrecarrera-nav {
+    background: white;
+    border: none;
+}
+
+.sobrecarrera-nav ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sobrecarrera-nav li {
+    flex: 1;
+    text-align: center;
+}
+
+.sobrecarrera-nav a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.sobrecarrera-nav a:hover {
+    background: #f4c430;
+}
+
+.sobrecarrera-main {
+    display: flex;
+    min-height: 500px;
+}
+
+.sobrecarrera-menu {
+    background: #0b3d73;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sobrecarrera-menu button {
+    background: #f4c430;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sobrecarrera-menu button:hover {
+    background: #e6b800;
+}
+
+.sobrecarrera-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,149 @@
+/* ===== CATALOGO DE PROFESORES ===== */
+.pagina-catalogo {
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+}
+
+.pagina-catalogo header {
+    background: #f7f7f7;
+    border-bottom: 1px solid #ddd;
+    padding: 20px 20px;
+}
+
+.pagina-catalogo .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pagina-catalogo .header-center h1 {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+    text-align: center;
+}
+
+.pagina-catalogo .header-center p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.pagina-catalogo .layout {
+    display: flex;
+    flex: 1;
+}
+
+.pagina-catalogo .sidebar {
+    width: 240px;
+    background-color: #0b3d73;
+    padding: 20px;
+}
+
+.pagina-catalogo .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pagina-catalogo .sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.pagina-catalogo .sidebar ul li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.pagina-catalogo .sidebar ul li a:hover,
+.pagina-catalogo .sidebar ul li a.active {
+    background-color: #f4c430;
+    color: #0b3d73;
+    font-weight: bold;
+}
+
+.pagina-catalogo .contenido {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.pagina-catalogo .contenido-inner {
+    max-width: 1200px;
+    width: 100%;
+}
+
+.pagina-catalogo .profesor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.pagina-catalogo .card-container {
+    perspective: 1000px;
+}
+
+.pagina-catalogo .card {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: pointer;
+}
+
+.pagina-catalogo .card:hover {
+    transform: rotateY(180deg);
+}
+
+.pagina-catalogo .card-front,
+.pagina-catalogo .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    backface-visibility: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.pagina-catalogo .card-front {
+    background: #f4c430;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.pagina-catalogo .card-front img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.pagina-catalogo .card-front .nombre {
+    font-weight: bold;
+    color: #0b3d73;
+    text-align: center;
+}
+
+.pagina-catalogo .card-back {
+    background: #0b3d73;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+}

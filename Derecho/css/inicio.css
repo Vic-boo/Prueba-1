@@ -1,0 +1,96 @@
+/* ===== INICIO EGRESADOS ===== */
+.pagina-inicio {
+    background: url("/imagenes/campus.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    overflow: scroll;
+}
+
+.header {
+    width: 100%;
+    background: #f7f7f7;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.header-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-contenido img {
+    height: 80px;
+    width: auto;
+}
+
+.titulo-header {
+    text-align: center;
+}
+
+.titulo-header h1 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.titulo-header h2 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.contenedor-principal {
+    display: flex;
+}
+/* ======== Sidebar (menú lateral) ======== */
+.sidebar {
+    width: 250px;
+    background: #f0f0f0;      /* fondo gris claro */
+    padding: 20px 0;
+    box-shadow: inset -1px 0 0 #ddd; /* línea divisoria */
+    min-height: 100vh;        /* ocupa toda la altura */
+    position: sticky;         /* se queda fijo al hacer scroll */
+    top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    border-left: 4px solid transparent; /* para efecto al hacer hover */
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a:focus {
+    background: #003366;   /* azul institucional */
+    color: #fff;
+    border-left: 4px solid #ffcc00; /* franja amarilla al lado */
+}
+
+.contenido {
+    flex: 1;
+    margin-left: 270px;
+    padding: 20px;
+}
+
+.area-avisos {
+    background: rgba(255, 204, 0, 0.7); 
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}

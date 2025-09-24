@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("/imagenes/campus.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+/* ======== Layout con Sidebar ======== */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #f0f0f0;
+    padding: 20px 0;
+    box-shadow: inset -1px 0 0 #ddd;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a:focus {
+    background: #003366;
+    color: #fff;
+}
+
+/* ======== Contenido Principal ======== */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Caja amarilla translucida */
+.avisos-box {
+    background: rgba(255, 204, 0, 0.85);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.avisos-box h2 {
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+/* ======== Tarjetas ======== */
+.contenedor-creditos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-credito {
+    background: #ffcc00;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.tarjeta-credito:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-credito .icono {
+    font-size: 32px;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.tarjeta-credito h3 {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #222;
+}
+
+.tarjeta-credito p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ======== Botón ======== */
+.boton-volver {
+    display: inline-block;
+    background: #003366;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.boton-volver:hover {
+    background: #0055aa;
+}

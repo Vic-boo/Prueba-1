@@ -1,0 +1,87 @@
+/* ===== CALENDARIO ===== */
+.pagina-calendario {
+    background: linear-gradient(135deg, #1E4A72, #F4C430);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagina-calendario .contenedor-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.pagina-calendario .calendario-box,
+.pagina-calendario .anuncios-box {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    flex: 1;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    margin-top: 30px;
+}
+
+.pagina-calendario .calendario-tabla {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 8px;
+    text-align: center;
+    table-layout: fixed;
+    font-size: 14px;
+}
+
+.pagina-calendario .calendario-tabla th {
+    background-color: #1E4A72;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.pagina-calendario .calendario-tabla td {
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: background-color 0.3s;
+    aspect-ratio: 1 / 1;
+    height: 60px;
+    vertical-align: middle;
+}
+
+.pagina-calendario .calendario-tabla td:hover {
+    background-color: #F4C430;
+}
+
+.pagina-calendario .btn-accion {
+    width: 45%;
+    margin: 5px;
+    padding: 12px;
+    background-color: #1E4A72;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.pagina-calendario .btn-accion:hover {
+    background-color: #163a5f;
+}
+/* Botón hamburguesa dentro de header2 */
+.header2 .menu-toggle {
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    margin-left: 15px;
+    display: none; /* Oculto en pantallas grandes */
+}
